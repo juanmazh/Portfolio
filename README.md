@@ -1,68 +1,7 @@
-# 🚀 Portfolio Personal - Juan Manuel Zafra Hernández
+# Portfolio (retirado)
 
-Portfolio profesional desarrollado con **Astro** y **Tailwind CSS** para mostrar mis proyectos, habilidades y experiencia en desarrollo web.
+Este era mi portfolio en GitHub Pages. Ya no se mantiene: ahora está en **[juanmazh.dev](https://juanmazh.dev)**, con la experiencia y la formación en [juanmazh.dev/portfolio](https://juanmazh.dev/portfolio/) y una página por proyecto.
 
-## ✨ Características
+`juanmazh.github.io/Portfolio` solo redirige allí. La página de redirección está en `site/` y la publica `.github/workflows/deploy.yml`. El código antiguo, hecho con Astro y Tailwind, sigue en el historial de git.
 
-- 🎨 **Diseño moderno y responsive** con Tailwind CSS
-- ⚡ **Rendimiento optimizado** gracias a Astro
-- 📱 **Totalmente responsive** para todos los dispositivos
-- 🎯 **SEO optimizado** para mejor visibilidad
-- 🚀 **Despliegue automático** en GitHub Pages
-
-## 🛠️ Tecnologías utilizadas
-
-- **Framework:** Astro
-- **Styling:** Tailwind CSS
-- **Lenguaje:** TypeScript
-- **Deployment:** GitHub Pages + GitHub Actions
-
-## 📁 Estructura del proyecto
-
-```
-src/
-├── components/     # Componentes reutilizables
-├── data/          # Datos JSON del portfolio
-├── layouts/       # Layouts de página
-├── pages/         # Páginas de la aplicación
-└── styles/        # Estilos globales
-```
-
-## 🚀 Instalación y desarrollo
-
-1. **Clona el repositorio:**
-   ```bash
-   git clone https://github.com/juanmazh/Portfolio.git
-   cd Portfolio
-   ```
-
-2. **Instala las dependencias:**
-   ```bash
-   npm install
-   ```
-
-3. **Ejecuta el servidor de desarrollo:**
-   ```bash
-   npm run dev
-   ```
-
-4. **Construye para producción:**
-   ```bash
-   npm run build
-   ```
-
-## 🌐 Despliegue
-
-El portfolio se despliega automáticamente en GitHub Pages cada vez que se hace push a la rama `main`.
-
-**URL del portfolio:** https://juanmazh.github.io/Portfolio
-
-## 📧 Contacto
-
-- **Email:** juanmazh.dev@gmail.com
-- **LinkedIn:** [Juan Manuel Zafra Hernández](https://www.linkedin.com/in/juan-manuel-zafra-hernández-8b8b8b8b8/)
-- **GitHub:** [@juanmazh](https://github.com/juanmazh)
-
----
-
-Desarrollado con ❤️ por Juan Manuel Zafra Hernández
+Código de la web actual: [juanmazh/juanmazh.dev](https://github.com/juanmazh/juanmazh.dev).
