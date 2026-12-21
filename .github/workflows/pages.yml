@@ -1,4 +1,4 @@
-name: Deploy redirect to GitHub Pages
+name: Pages (redirección)
 
 on:
   push:
